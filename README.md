@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs MCP Server Change and Health Monitor actor on A
 
 ## What it does
 
-Give it MCP server URLs, npm packages, or a search of the official MCP Registry. It speaks the MCP protocol to each server and returns whether the server answered, how fast, the tools it exposes now, and what changed since the last run. Changes are marked breaking, warning, or info.
+Give it MCP server URLs, npm packages, or a search of the official MCP Registry. It speaks the MCP protocol to each server and returns whether the server answered, how fast, the tools it exposes now, a 0 to 100 `catalog_quality_score` (tools and arguments with no description, tools with no read or write annotation), and what changed since the last run. Changes are marked breaking, warning, or info.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
