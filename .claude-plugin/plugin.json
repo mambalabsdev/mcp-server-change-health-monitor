@@ -1,7 +1,7 @@
 {
   "name": "mamba-mcp-server-change-health-monitor",
   "displayName": "MCP Server Change and Health Monitor",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "description": "MCP server for MCP Server Change and Health Monitor. Checks MCP servers for uptime and tool changes, with breaking changes marked. Runs on Apify.",
   "author": {
     "name": "Mamba Labs",
@@ -37,7 +37,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-server-change-health-monitor@1.0.3"
+        "@mambalabsdev/mcp-server-change-health-monitor@1.0.5"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
